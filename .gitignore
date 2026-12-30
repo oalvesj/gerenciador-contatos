@@ -1,0 +1,4 @@
+database.sqlite
+uploads/*
+!uploads/
+_apagar/
